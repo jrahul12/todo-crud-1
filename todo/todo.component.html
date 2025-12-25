@@ -1,0 +1,44 @@
+<!-- <div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <div class="card">
+                <div class="card-body">
+                    <div class="form-group mb-2">
+                        <label>Todo Item</label>
+                        <input type="text" class="mb-3 form-control" #todoItem placeholder="Enter todo" />
+                    </div>
+
+                    <button mat-raised-button color="primary" class=" w-100" (click)="onTodoAdd()">
+                        Add Todo
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <ul class="list-group" *ngIf="todoArr.length > 0; else noTodo">
+                <li *ngFor="let todo of todoArr; trackBy: trackById"
+                    class="list-group-item d-flex justify-content-between align-items-center">
+                    <strong>
+                        {{ todo.todoItem }}
+                    </strong>
+
+                    <div>
+                        <button mat-mini-fab color="primary" class="mr-3">
+                            <mat-icon>edit</mat-icon>
+                        </button>
+                        <button mat-mini-fab color="warn" (click)="removeTodo(todo.id)">
+                            <mat-icon>delete</mat-icon>
+                        </button>
+                    </div>
+                </li>
+            </ul>
+
+            <ng-template #noTodo>
+                <p class="alert alert-warning text-center">
+                    NO TODOS !!!
+                </p>
+            </ng-template>
+        </div>
+    </div>
+</div> -->
